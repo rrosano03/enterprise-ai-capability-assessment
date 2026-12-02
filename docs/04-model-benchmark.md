@@ -53,7 +53,7 @@ The scores that drove the result, according to the report:
 - **Gemini 4 Hydrogen** got 2 on maturity. It launched on 12 Nov 2026, five days before the test, and had little history of stability or pricing. The same vendor was about to double the price of its Carbon and Argon models on 1 Dec 2026, from US$ 2/10 to US$ 4/20.
 - **GPT-6 Sol** performed evenly on every criterion. It is the natural control and backup model.
 
-*Reviewer note:* for Flash-Lite, the consistency criterion scores a success rate (1 failed run of 2), not field agreement, because no consistency pair exists. The criterion is not measured the same way for all four models.
+*Author's note:* for Flash-Lite, the consistency criterion scores a success rate (1 failed run of 2), not field agreement, because no consistency pair exists. The criterion is not measured the same way for all four models.
 
 ## 4.4 Benchmark conclusion (proposed roles for the pilot)
 

@@ -43,7 +43,7 @@ The deck shows the three critical risks and merges R4 and R5 into one row. It re
 
 ## Mapping to the NIST AI RMF functions
 
-The report says its risk analysis follows the four NIST AI RMF functions. *Reviewer mapping* (the report does not tag each item to a function):
+The report says its risk analysis follows the four NIST AI RMF functions. *Author's mapping* (the report does not tag each item to a function):
 
 | Function | Where it appears in the assessment |
 |---|---|

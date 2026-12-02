@@ -57,4 +57,4 @@ Fields compared between B and C: intent, secondary intents, urgency, route to a 
 - Default reasoning levels differ by vendor.
 - The timings include reasoning, network and rendering.
 - The results show behaviors and risks, but **the sample does not allow accuracy to be estimated**.
-- The model choice must be confirmed on at least 300 real labelled tickets.
+- The model choice must be confirmed on at least 300 real labeled tickets.

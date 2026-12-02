@@ -40,7 +40,7 @@ Proposed model roles: **Gemini 4 Hydrogen** as the primary model and **GPT-6 Sol
 
 | Phase | Weeks | Deliverables | Criterion to advance |
 |---|---|---|---|
-| 0. Preparation | 1–2 | 500 labelled tickets. An evaluation set of 300 real cases plus 60 adversarial or unanswerable ones. A policy revision (a rule for "product different from the order"). RIPD and vendor contract. Baseline measurement of first-response and handling time | Evaluation set and policy approved by the support supervisor |
+| 0. Preparation | 1–2 | 500 labeled tickets. An evaluation set of 300 real cases plus 60 adversarial or unanswerable ones. A policy revision (a rule for "product different from the order"). RIPD and vendor contract. Baseline measurement of first-response and handling time | Evaluation set and policy approved by the support supervisor |
 | 1a. Rules and shadow mode | 3–4 | Automatic tracking on WhatsApp. The LLM classifies in parallel, invisible to agents. Hydrogen vs Sol comparison | Tracking resolved without an agent in at least 85% of cases. Model chosen on the evaluation set |
 | 1b. Visible copilot | 5–6 | A helpdesk panel with classification, priority and draft. Mandatory human approval | The criteria in 6.4, measured for 2 weeks |
 | 2. Decision | 7–8 | A results report. A decision on expanding to email and chat. A list of categories that are candidates for automatic sending | Leadership approval |
@@ -72,7 +72,7 @@ These are **targets**. No pilot was run, so none of them has a measured result.
 | Dimension | Rating | Comment |
 |---|---|---|
 | Technical | High | The orders, carrier and helpdesk APIs already exist, and the models offer APIs with structured output |
-| Data | Medium | The historical tags are inconsistent. Labelling 500 tickets in phase 0 addresses this |
+| Data | Medium | The historical tags are inconsistent. Labeling 500 tickets in phase 0 addresses this |
 | Organizational | Medium | Depends on a policy owner and on team buy-in. A copilot meets less resistance than a replacement |
 | Legal (LGPD and CDC) | Medium | RIPD, vendor contract and a rule never to promise amounts, all completed before phase 1 |
 | Financial | High | R$ 38,000 to implement and R$ 2,100–4,500 a month to operate, against about R$ 19,800 a month in freed hours |

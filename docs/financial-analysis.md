@@ -56,7 +56,7 @@ The report applies the 50% haircut because freed hours only become value if they
 | Highest API scenario | GPT-6 Sol or Claude with reasoning | R$ 5,130/month ≈ 1.2 agents | Estimate |
 | Pilot API budget | — | Up to R$ 5,000/month | Target |
 
-## Sensitivity (reviewer checks, not in the report)
+## Sensitivity (author's checks, not in the report)
 
 These checks recompute the report's own formulas with its own ranges. They add no new data.
 
@@ -71,4 +71,4 @@ These checks recompute the report's own formulas with its own ranges. They add n
 
 - **Not a business case with real data.** The company, its volumes and its costs are invented.
 - **Not a measured return.** No system was built and no pilot was run.
-- **Not a full cost model.** It leaves out the agents' time for labelling and review in phase 0, change management, and vendor price changes beyond the 2× budget margin mentioned in the risk register. The implementation estimate is not itemized.
+- **Not a full cost model.** It leaves out the agents' time for labeling and review in phase 0, change management, and vendor price changes beyond the 2× budget margin mentioned in the risk register. The implementation estimate is not itemized.

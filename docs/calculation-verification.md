@@ -27,7 +27,7 @@ Every calculation and matrix in the report and the deck was recomputed from the 
 | Hybrid | 4.20 | 4.20 |
 | Sensitivity: coverage weight 15%, other weights × 85/70 | Rules 4.429, Hybrid 4.029 (also ML 3.486, LLM direct 3.029, Agent 2.025) | 4.43 vs 4.03 |
 
-**Reviewer addition.** Under the same proportional rescaling, the Hybrid–Rules difference equals 4w − 1, where w is the coverage weight. The two options therefore tie at **w = 25%**.
+**Author's addition.** Under the same proportional rescaling, the Hybrid–Rules difference equals 4w − 1, where w is the coverage weight. The two options therefore tie at **w = 25%**.
 
 The deck shows the same matrix with the two cost criteria merged into one 20% column ("3/4" = implementation 3, operation 4). The scores and totals are identical.
 
@@ -87,7 +87,7 @@ Other checks:
 | Net gain at 50% realization | 9,890 − 3,300 = R$ 6,590 | about R$ 6,600 |
 | Payback | 38,000 ÷ 6,590 = 5.8 months | about 6 months |
 
-The R$ 3,300 operating cost used for the net gain is the midpoint of the stated R$ 2,100–4,500 range. The report does not state this. Over the whole range, the payback runs from 4.9 to 7.1 months ([financial analysis](financial-analysis.md#sensitivity-reviewer-checks-not-in-the-report)).
+The R$ 3,300 operating cost used for the net gain is the midpoint of the stated R$ 2,100–4,500 range. The report does not state this. Over the whole range, the payback runs from 4.9 to 7.1 months ([financial analysis](financial-analysis.md#sensitivity-authors-checks-not-in-the-report)).
 
 ## Wording notes
 
@@ -97,4 +97,4 @@ These are not calculation errors. They are places where the text and the arithme
 2. **"Raise conversion by 10%".** The calculation treats the uplift as 10% of the 1,140 pre-sale questions turning into orders. That is not a relative 10% increase over a baseline conversion rate, which the report does not give. The report flags the assumption itself as unvalidated.
 3. **The deck's headline.** The deck says that with the policy "the three models got the 6 messages right". The report says the three models got the **intent** right for all 6 messages, and it documents policy misreadings in M3 and the standard delivery time still being quoted in M6. The report's narrower wording is the accurate one.
 4. **The Flash-Lite consistency score.** In the benchmark matrix, Flash-Lite is scored on a success rate ("50% success"), not on field agreement between two valid runs.
-5. **The copilot's hour savings.** They apply to all contacts not automated, including categories that section 2.1 assigns to rules or agents. Restricting them to the four LLM-assisted categories would give about 186 h instead of 258 h ([financial analysis](financial-analysis.md#sensitivity-reviewer-checks-not-in-the-report)).
+5. **The copilot's hour savings.** They apply to all contacts not automated, including categories that section 2.1 assigns to rules or agents. Restricting them to the four LLM-assisted categories would give about 186 h instead of 258 h ([financial analysis](financial-analysis.md#sensitivity-authors-checks-not-in-the-report)).

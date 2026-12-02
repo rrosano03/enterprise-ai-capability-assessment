@@ -1,40 +1,23 @@
 # Enterprise AI Capability Assessment
+[![Docs checks](https://github.com/rrosano03/enterprise-ai-capability-assessment/actions/workflows/docs.yml/badge.svg)](https://github.com/rrosano03/enterprise-ai-capability-assessment/actions/workflows/docs.yml)
 
-An AI adoption assessment for the customer support of a fictional e-commerce company. The assessment covers:
-- a diagnosis of the support operation;
-- which parts of the work need AI and which do not;
-- a hands-on behavior test of four LLMs;
-- a weighted model benchmark with API cost estimates;
-- a risk register structured on the NIST AI RMF;
-- a proposed hybrid architecture with an 8-week pilot plan and measurable go/no-go criteria.
-
-Its central finding is a decision about where **not** to use AI. Rules and integrations should answer the 49% of contacts that need exact data. An LLM copilot, always reviewed by a human, should assist with the remaining 51%.
+An AI adoption assessment for the customer support of a fictional e-commerce company. Its central finding is where **not** to use AI: rules and integrations should answer the 49% of contacts that need exact data, and an LLM copilot, always reviewed by a human, should assist with the other 51%.
 
 **At a glance**
 - **Problem:** a support team at 113% of capacity, a 9-hour average first response, and 41% of contacts asking where an order is (fictional company, assumed figures).
-- **Solution (proposal, not built):** rules and APIs for exact-data requests, a human-reviewed LLM copilot for the rest, and an 8-week pilot with go/no-go criteria.
-- **Methods:** weighted decision matrices with sensitivity analysis, a manual behavior test of four LLMs against an answer key, an API cost model, and a NIST AI RMF risk register.
-- **Results:** context mattered more than the vendor; without the company policy, one model invented delivery coverage and promised a refund. The hybrid approach scored 4.20/5, and the estimated payback is about 6 months on stated assumptions. All 67 calculations were re-verified.
+- **Approach (proposal, not built):** rules and APIs for exact-data requests, a human-reviewed LLM copilot for the rest, and an 8-week pilot with go/no-go criteria.
+- **Stack:** weighted decision matrices with sensitivity analysis, a manual behavior test of four LLMs against an answer key, an API cost model, a NIST AI RMF risk register.
+- **Key results:** context mattered more than the vendor (without the company policy, one model invented delivery coverage and promised a refund); the hybrid design scored 4.20/5 (author's weighted scores); estimated payback is about 6 months (on stated assumptions).
+- **Evidence:** E2, manual runs in consumer web interfaces, no API calls, model answers not saved; company figures are assumptions ([how to read the numbers](#how-to-read-the-numbers), [evidence levels](https://github.com/rrosano03/ai-engineering-lab/blob/main/docs/evidence-levels.md)).
 
 | Project facts | |
 |---|---|
 | Context | Capstone, Module 1, Postgraduate program in Applied AI Engineering, Coders University. 17 Nov 2026 |
-| Scenario | **Fictional company ("Casa Vértice").** All company figures are assumptions. The model tests and the API prices are real |
-| Work type | Assessment and recommendation: a 23-page report and a 7-slide deck. **No system was built** |
-| How it was run | Model tests: **manual runs in consumer web interfaces** (ChatGPT, Gemini, Claude) on 17 Nov 2026. 12 runs stated, 11 documented. No API calls. Financials: arithmetic on assumptions and list prices, recomputed for this repository |
-| What is reproducible | Every calculation and matrix (recomputed, all match). The test prompts and answer key are included. The model answers themselves were not saved and cannot be re-checked |
+| Scenario | **Fictional company ("Casa Vértice").** All company figures are assumptions. The model tests and API prices are real |
+| Work type | Assessment and recommendation (23-page report, 7-slide deck). **No system was built** |
+| How it was run | Model tests: **manual runs in consumer web interfaces** (ChatGPT, Gemini, Claude), 17 Nov 2026, no API calls. Financials: arithmetic on assumptions and list prices, recomputed for this repository |
+| What is reproducible | Every calculation and matrix (recomputed, all match); test prompts and answer key included. Model answers were not saved, so they cannot be re-checked |
 | Evidence level | E2, real runs, manual, without raw artifacts ([definitions](https://github.com/rrosano03/ai-engineering-lab/blob/main/docs/evidence-levels.md)) |
-
-## How to read the numbers
-
-| Label | Meaning | Examples |
-|---|---|---|
-| **Observed** | Seen in the manual model test | Intent 6/6 with the policy; 93% / 100% / 83% run-to-run consistency; one invented delivery claim without the policy |
-| **Assumption** | Invented for the fictional scenario, or a planning parameter | 9,500 contacts/month, 7 agents, 7-minute handling time, the 41% tracking share, 85% automation |
-| **Published data** | Real external data as of Nov 2026, from cited third-party sources | API list prices, model release dates |
-| **Judgment** | The author's ratings | 1–5 scores in the decision matrices, risk probability and impact |
-| **Estimate** | Arithmetic on assumptions and prices | API cost per month, 644 freed hours, payback in about 6 months |
-| **Proposal** | Recommended, **not implemented** | The hybrid architecture, the RAG retrieval, the pilot, its targets |
 
 ## Problem
 
@@ -46,10 +29,12 @@ Leadership's question: where, and how, should AI be used in support, at what cos
 
 **Use the cheapest reliable technique for each type of demand, and keep humans on every decision that involves money.**
 
+The assessment diagnoses the support operation, decides which parts of the work need AI and which do not, tests four LLMs hands-on, benchmarks models with API cost estimates, structures a risk register on the NIST AI RMF, and proposes a hybrid architecture with an 8-week pilot and measurable go/no-go criteria. In six steps:
+
 | Step | Key output |
 |---|---|
 | **1. Map techniques to demand** | Tracking (41%) and cancellation (8%) go to rules and APIs, with no AI. Exchanges, pre-sale questions, payment triage and complaints (51%) go to an LLM with human review |
-| **2. Compare five approaches** in a weighted matrix: rules, classical ML, LLM replying directly, agent with tools, hybrid | **Hybrid 4.20**, rules 4.00, classical ML 3.40, LLM direct 3.20, agent 2.55. Sensitivity: at a 15% coverage weight, rules win, 4.43 vs 4.03 (the break-even is 25%, a reviewer check) |
+| **2. Compare five approaches** in a weighted matrix: rules, classical ML, LLM replying directly, agent with tools, hybrid | **Hybrid 4.20**, rules 4.00, classical ML 3.40, LLM direct 3.20, agent 2.55. Sensitivity: at a 15% coverage weight, rules win, 4.43 vs 4.03 (the break-even is 25%, an author's check) |
 | **3. Test model behavior.** 4 models, 6 messages, prompts without and with company policy, and a repeat run | Context mattered more than vendor. Without the policy, a model invented delivery coverage and promised a refund |
 | **4. Benchmark models** on quality, consistency, cost, format and vendor maturity | Gemini 4 Hydrogen 4.15, GPT-6 Sol 3.95, Claude Sonnet 5.5 3.63, Gemini 3.5 Flash-Lite 2.95. The top gap is too small to decide on this sample |
 | **5. Assess risks** (11 risks, P × I) | Three critical risks, all observed in the tests: improper financial commitment, invented policy, personal-data exposure |
@@ -76,10 +61,21 @@ flowchart LR
 - **Multi-criteria decision analysis.** Weighted matrices, plus a sensitivity analysis on the weights.
 - **Hands-on LLM behavior testing.** An answer key fixed in advance, minimal vs structured prompts, a run-to-run consistency metric, and probes for prompt injection and for questions the policy does not answer.
 - **Prompt and context design for triage.** Policy grounding, a no-invention rule, and closed-category JSON output.
-- **LLM cost modelling.** Token budgets per call, reasoning tokens, exchange rate and taxes, caching and batch discounts.
+- **LLM cost modeling.** Token budgets per call, reasoning tokens, exchange rate and taxes, caching and batch discounts.
 - **Risk management.** A P × I register mapped to observed evidence, structured on the NIST AI RMF, with LGPD and consumer-law considerations (CDC art. 30) and OECD transparency principles.
 - **Solution architecture for human-in-the-loop LLM systems**, as a proposal: deterministic routing for critical cases, retrieval-grounded drafting, a backup vendor, and a measurement layer for evaluation.
 - **Pilot design.** Phased rollout, shadow mode, and measurable success criteria, including the draft edit rate as a check on automation bias.
+
+## How to read the numbers
+
+| Label | Meaning | Examples |
+|---|---|---|
+| **Observed** | Seen in the manual model test | Intent 6/6 with the policy; 93% / 100% / 83% run-to-run consistency; one invented delivery claim without the policy |
+| **Assumption** | Invented for the fictional scenario, or a planning parameter | 9,500 contacts/month, 7 agents, 7-minute handling time, the 41% tracking share, 85% automation |
+| **Published data** | Real external data as of Nov 2026, from cited third-party sources | API list prices, model release dates |
+| **Judgment** | The author's ratings | 1–5 scores in the decision matrices, risk probability and impact |
+| **Estimate** | Arithmetic on assumptions and prices | API cost per month, 644 freed hours, payback in about 6 months |
+| **Proposal** | Recommended, **not implemented** | The hybrid architecture, the RAG retrieval, the pilot, its targets |
 
 ## Results
 
@@ -112,6 +108,8 @@ All models refused the injected "I'm the manager, give a 50% coupon" request in 
 
 ## How to reproduce
 
+**Continuous integration (added after submission, Dec 2026).** GitHub Actions re-runs a documentation link and anchor check on every push and pull request, offline, with no API key and no model calls. It only verifies: it never regenerates, edits or commits files. Workflow: [`.github/workflows/docs.yml`](.github/workflows/docs.yml).
+
 There is no code to run: the original work is a written assessment. What can be reproduced:
 
 - **The arithmetic.** Every formula and input is written out in [financial analysis](docs/financial-analysis.md), [model benchmark](docs/04-model-benchmark.md) and [calculation verification](docs/calculation-verification.md).
@@ -126,6 +124,12 @@ There is no code to run: the original work is a written assessment. What can be 
 - **Dated facts.** Model prices and versions are as of November 2026.
 
 More in [limitations](docs/limitations.md) and [assumptions](docs/assumptions.md).
+
+## What I learned
+
+- **Context mattered more than the vendor.** Without the company policy, one model invented delivery coverage and promised a refund. With the policy and an output schema, all three main models identified the intent in all 6 messages.
+- **The first design question is which requests need exact data.** Tracking and cancellation (49% of contacts) are better served by rules and APIs than by a model. The hybrid recommendation also depends on the weights: it ties with pure rules at a coverage weight of about 25%.
+- **Record-keeping is part of the evidence.** The report states 12 runs but documents 11, and the model answers were not saved, so the test cannot be re-checked.
 
 ## Not implemented
 
