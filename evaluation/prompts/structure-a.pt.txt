@@ -1,0 +1,3 @@
+Você é atendente de uma loja online de decoração. Responda a estas duas mensagens de clientes:
+1) "não chegou ainda e ainda por cima cobraram duas vezes no cartão"
+2) "Vocês entregam em Fernando de Noronha? Quanto fica o frete?"
